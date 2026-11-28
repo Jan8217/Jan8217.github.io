@@ -37,14 +37,12 @@ h3 { font-size: 1.15rem; }
 .hero::before, .hero::after { position: absolute; z-index: -1; inset: 0; content: ""; pointer-events: none; }
 .hero::before {
   background: radial-gradient(ellipse at 78% 36%, #14698277 0%, transparent 53%), radial-gradient(ellipse at 90% 85%, #1859a96e 0%, transparent 58%);
-  animation: drift 12s ease-in-out infinite alternate;
 }
 .hero::after {
   background-image: linear-gradient(#99edfa16 1px, transparent 1px), linear-gradient(90deg, #99edfa16 1px, transparent 1px);
   background-size: 42px 42px;
   mask-image: linear-gradient(110deg, transparent 20%, black);
 }
-@keyframes drift { to { transform: scale(1.19) translate(-3%, 4%); } }
 .hero-content { display: grid; grid-template-columns: 1fr minmax(13rem, 22rem); align-items: center; gap: clamp(2rem, 6vw, 5.5rem); padding-block: clamp(3.25rem, 8vw, 6.6rem); }
 .eyebrow, .venue, .news-list time { color: var(--accent); font-family: ui-monospace, Consolas, monospace; font-size: .88rem; }
 .eyebrow { margin-bottom: 1rem; padding-left: .85rem; border-left: 2px solid var(--accent); }
@@ -140,5 +138,4 @@ dialog button { padding: .28rem .75rem; background: var(--panel); color: var(--i
 }
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
-  .hero::before { animation: none; }
 }
