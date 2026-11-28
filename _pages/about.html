@@ -14,19 +14,12 @@ redirect_from:
   <meta name="description" content="Zhaokun Yan is an AI researcher at CAICT working on multimodal reasoning, long-video understanding, and AI for public health.">
   <meta name="theme-color" content="#f8fbf8">
   <link rel="canonical" href="https://jan8217.github.io/">
-  <link rel="stylesheet" href="/assets/home/home.css?v=4">
+  <link rel="stylesheet" href="/assets/home/home.css?v=5">
   <link rel="stylesheet" href="/assets/home/light.css?v=5">
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
-  <header class="site-header">
-    <nav class="wrap navigation" aria-label="Main navigation">
-      <div class="nav-links">
-        <a href="#about">About</a><a href="#news">News</a><a href="#publications">Publications</a>
-        <a href="#projects">Projects</a><a href="/photos/">Photos</a><a href="#contact">Contact</a>
-      </div>
-    </nav>
-  </header>
+  {% include personal-navigation.html %}
   <main id="main">
     <section class="hero" aria-labelledby="name">
       <div class="wrap hero-content">
@@ -101,9 +94,5 @@ redirect_from:
       </div>
     </section>
   </main>
-  <footer class="wrap footer">
-    <span>Zhaokun Yan</span>
-    <div><a href="{{ site.cv_url }}">CV</a></div>
-  </footer>
 </body>
 </html>

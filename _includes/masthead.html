@@ -9,12 +9,9 @@
           <li class="masthead__menu-item masthead__menu-item--lg"><a href="{{ base_path }}/">{{ site.title }}</a></li>
           
           {% for link in site.data.navigation.main %}
-            {% if link.url contains 'http' %}
-              {% assign domain = '' %}
-            {% else %}
-              {% assign domain = base_path %}
-            {% endif %}
-            <li class="masthead__menu-item"><a href="{{ domain }}{{ link.url }}">{{ link.title }}</a></li>
+            {% assign link_url = link.url %}
+            {% if link.cv %}{% assign link_url = site.cv_url %}{% endif %}
+            <li class="masthead__menu-item"><a href="{{ link_url | relative_url }}">{{ link.title }}</a></li>
           {% endfor %}
           </ul>
         <ul class="hidden-links hidden"></ul>

@@ -10,20 +10,12 @@ permalink: /photos/
   <meta name="theme-color" content="#07111c">
   <title>Life in photos · Zhaokun Yan</title>
   <link rel="canonical" href="https://jan8217.github.io/photos/">
-  <link rel="stylesheet" href="/assets/home/home.css">
+  <link rel="stylesheet" href="/assets/home/home.css?v=5">
   <script src="/assets/home/home.js" defer></script>
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
-  <header class="site-header">
-    <nav class="wrap navigation" aria-label="Main navigation">
-      <a class="brand" href="/">Zhaokun Yan</a>
-      <div class="nav-links">
-        <a href="/#about">About</a><a href="/#news">News</a><a href="/#publications">Publications</a>
-        <a href="/#projects">Projects</a><a href="/photos/" aria-current="page">Photos</a><a href="/#contact">Contact</a>
-      </div>
-    </nav>
-  </header>
+  {% include personal-navigation.html %}
   <main class="wrap" id="main">
     <section class="section" aria-labelledby="photos-title">
       <h1 class="page-title" id="photos-title">Life in photos</h1>
@@ -49,10 +41,6 @@ permalink: /photos/
         </div>
     </section>
   </main>
-  <footer class="wrap footer">
-    <span>Zhaokun Yan</span>
-    <div><a href="{{ site.cv_url }}">CV</a></div>
-  </footer>
 
   <dialog id="photo-viewer" aria-label="Photo viewer">
     <button class="viewer-close" type="button" aria-label="Close photo">×</button>

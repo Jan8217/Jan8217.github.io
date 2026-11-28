@@ -1,0 +1,18 @@
+{% assign home_url = '/' | relative_url %}
+{% assign anchor_prefix = home_url %}
+{% if page.url == '/' %}{% assign anchor_prefix = '' %}{% endif %}
+<header class="site-header">
+  <nav class="wrap navigation" aria-label="Main navigation">
+    {% unless page.url == '/' %}<a class="brand" href="{{ home_url }}">{{ site.title | escape }}</a>{% endunless %}
+    <div class="nav-links">
+      <a href="{{ anchor_prefix }}#about">About</a>
+      <a href="{{ anchor_prefix }}#news">News</a>
+      <a href="{{ anchor_prefix }}#publications">Publications</a>
+      <a href="{{ anchor_prefix }}#projects">Projects</a>
+      <a href="{{ '/photos/' | relative_url }}"{% if page.url == '/photos/' %} aria-current="page"{% endif %}>Photos</a>
+      <a href="{{ anchor_prefix }}#contact">Contact</a>
+      <a href="{{ site.cv_url | relative_url }}">CV</a>
+      <a href="{{ '/posts/' | relative_url }}"{% if page.url == '/posts/' %} aria-current="page"{% endif %}>Post</a>
+    </div>
+  </nav>
+</header>

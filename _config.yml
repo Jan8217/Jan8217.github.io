@@ -176,11 +176,8 @@ defaults:
       path: ""
       type: posts
     values:
-      layout: single
-      author_profile: true
-      read_time: true
-      share: true
-      related: true
+      layout: writing
+      permalink: /posts/:year/:month/:day/:title/
   # _pages
   - scope:
       path: ""

@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="{{ page.lang | default: site.locale | escape }}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f8fbf8">
+  <title>{{ page.title | escape }} · {{ site.title | escape }}</title>
+  <link rel="canonical" href="{{ page.url | absolute_url | escape }}">
+  <link rel="stylesheet" href="{{ '/assets/home/home.css' | relative_url }}?v=5">
+  <link rel="stylesheet" href="{{ '/assets/home/light.css' | relative_url }}?v=5">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  {% include personal-navigation.html %}
+  <main class="wrap writing" id="main">
+    <section class="section" aria-labelledby="writing-title">
+      <header>
+        <h1 class="page-title" id="writing-title">{{ page.title | escape }}</h1>
+        {% if page.date %}
+          <p><time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: '%B %-d, %Y' }}</time></p>
+        {% endif %}
+      </header>
+      <div class="writing-content">
+        {{ content }}
+      </div>
+    </section>
+  </main>
+</body>
+</html>

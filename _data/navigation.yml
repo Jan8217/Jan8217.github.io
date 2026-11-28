@@ -9,7 +9,10 @@ main:
     url: /publications/  
     
   - title: "CV"
-    url: /cv/
+    cv: true
   
   - title: "Photos"
     url: /photos/
+
+  - title: "Post"
+    url: /posts/
