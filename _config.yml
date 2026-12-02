@@ -16,7 +16,7 @@ url                      : https://jan8217.github.io # the base hostname & proto
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
 repository               : "Jan8217/jan8217.github.io"
 
-cv_url                   : "/assets/Curriculum_Vitae.pdf?v=ac8003446915"
+cv_url                   : "/assets/Curriculum_Vitae.pdf?v=b8d79bd559d3"
 
 # Site Author - The following control what appear as part of the author content on the side bar.
 #               If a field is blank the icon and link will not appear, otherwise it will be shown.
